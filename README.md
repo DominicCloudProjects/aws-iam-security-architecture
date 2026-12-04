@@ -186,4 +186,4 @@ aws-iam-security-architecture/
 
 - All data is fictional sample data. The company is fictional.
 - AWS account IDs and key IDs are replaced with placeholders in the policy files, and are redacted in screenshots.
-- The resources were created for this lab and removed afterward.
+- - The billable resources (KMS key, S3 buckets, and CloudTrail) were removed or scheduled for deletion after testing. The IAM Identity Center configuration was retained at no cost.
